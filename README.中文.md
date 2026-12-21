@@ -155,8 +155,8 @@ list:
   </tr>
   <tr>
     <td><a href="https://getsol.us">Solus</a></td>
-    <td><a href="https://getsol.us/articles/package-management/basics/en">eopkg</a></td>
-    <td><a href="https://dev.getsol.us/source/just/">just</a></td>
+    <td><a href="https://help.getsol.us/docs/user/package-management/basics">eopkg</a></td>
+    <td><a href="https://github.com/getsolus/packages/tree/main/packages/j/just">just</a></td>
     <td><code>eopkg install just</code></td>
   </tr>
   <tr>
